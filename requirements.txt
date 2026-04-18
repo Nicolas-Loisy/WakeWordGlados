@@ -1,0 +1,16 @@
+# Détection et calcul des embeddings
+openWakeWord
+onnxruntime
+
+# Enregistrement audio
+sounddevice
+
+# Traitement des données
+numpy
+scipy<1.15
+onnx
+huggingface_hub
+
+# PyTorch CPU — installer séparément dans cet ordre :
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+#   pip install torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu

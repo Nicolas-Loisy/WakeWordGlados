@@ -1,0 +1,7 @@
+wakeword_data/
+models/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.tflite

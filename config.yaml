@@ -1,0 +1,4 @@
+wakeword:
+  provider: openwakeword
+  model: ./models/wakeword/hey_glados.tflite
+  threshold: 0.8
